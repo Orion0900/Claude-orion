@@ -63,7 +63,7 @@ export default function App() {
   const favorite = (recipe: Recipe) => book.save({ ...recipe, favorite: !recipe.favorite, updatedAt: new Date().toISOString() })
 
   const remove = (recipe: Recipe) => {
-    if (!window.confirm(`Delete “${recipe.title}”? This can't be undone once you leave the book.`)) return
+    if (!window.confirm(`Delete “${recipe.title}” from the book?`)) return
     book.remove(recipe.id)
     deleted.current.add(recipe.id)
     home()
