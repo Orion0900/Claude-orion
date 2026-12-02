@@ -59,6 +59,11 @@ end at your door.
 > paycheck in order with what's left after each, and every living expense
 > with a popout for the details, like each subscription. Ships at
 > `/o-budget/`. See [o-budget/README.md](o-budget/README.md).
+> [Recipe Book](recipe-book/) — our recipe book for the iPad: every recipe we
+> love in one place, with the TikTok or Pinterest link it came from, a photo,
+> tags, ingredients to tick off and steps to follow while cooking, and our own
+> notes, all kept on the device with backups to Files. Ships at
+> `/recipe-book/`. See [recipe-book/README.md](recipe-book/README.md).
 
 ## What it does
 
