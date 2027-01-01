@@ -1,0 +1,33 @@
+{
+  "checked_at": "2027-01-01T23:49:32.394Z",
+  "date": "2027-01-01",
+  "source": "https://www.essexapartmenthomes.com/apartments/seattle/vox/floor-plans-and-pricing",
+  "units": [
+    {
+      "unit": "406",
+      "plan": "Plan 1A",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 534,
+      "rent": 1849,
+      "available_on": "2027-01-01",
+      "facing": "South",
+      "special": null
+    },
+    {
+      "unit": "506",
+      "plan": "Plan 1A",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 534,
+      "rent": 1967,
+      "available_on": "2027-01-25",
+      "facing": "South",
+      "special": null
+    }
+  ],
+  "baseline": [
+    "406",
+    "506"
+  ]
+}
